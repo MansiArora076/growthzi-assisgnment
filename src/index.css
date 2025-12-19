@@ -1,3 +1,9 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -5,9 +11,70 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: #0a0a0a;
+  color: #ffffff;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+:root {
+  --max-width: 1200px;
+  --container-padding: 24px;
+  --bg: #0a0a0a;
+  --muted: rgba(255,255,255,0.7);
+}
+
+html {
+  /* Responsive base font sizing */
+  font-size: 16px;
+}
+
+/* Utility container to center content */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+/* Responsive images and media */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Make buttons and links more tappable on small screens */
+a, button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Responsive typography using clamp */
+h1 { font-size: clamp(1.6rem, 2.2vw + 1rem, 3rem); }
+h2 { font-size: clamp(1.4rem, 1.8vw + 0.8rem, 2.2rem); }
+h3 { font-size: clamp(1.2rem, 1.2vw + 0.6rem, 1.6rem); }
+
+/* Breakpoints: tablet and mobile adjustments */
+@media (max-width: 1024px) {
+  :root { --container-padding: 20px; }
+}
+
+@media (max-width: 768px) {
+  :root { --container-padding: 16px; }
+  html { font-size: 15px; }
+}
+

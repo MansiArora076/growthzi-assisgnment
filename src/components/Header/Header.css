@@ -1,0 +1,202 @@
+.portfolio-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 155px;
+  background-color: #0a0a0a;
+  min-height: 80vh;
+}
+
+
+
+.portfolio-header-left {
+  max-width: 500px;
+  padding: 40px 20px;
+}
+
+/* Greeting */
+.portfolio-header-greeting {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  padding-left: 44px;
+}
+
+/* Name */
+.portfolio-header-name {
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0 0 20px 0;
+}
+
+.bracket {
+  color: #ffd700;
+}
+
+.name-highlight {
+  color: #ffd700;
+  display: inline-block;
+}
+
+/* Role */
+.portfolio-header-role {
+  font-size: 26px;
+  font-weight: 600;
+  color: #e0e0e0;
+  margin-bottom: 30px;
+}
+
+/* Stats container */
+.portfolio-header-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* Each stat */
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Big number */
+.stat-number {
+  font-size: 44px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.25);
+}
+
+/* Label */
+.stat-label {
+  font-size:19px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 1.4;
+  font-family: roboto;
+}
+
+
+.portfolio-header-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.avatar-container {
+  position: relative;
+  width: 370px;
+  height: 370px;
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  
+  
+  position: relative;
+  z-index: 1;
+}
+
+.floating-icon {
+  position: absolute;
+  animation: float 3s ease-in-out infinite;
+  z-index: 2;
+}
+
+.icon-react {
+  top: 10%;
+  right: 10%;
+  animation-delay: 0s;
+}
+
+.icon-typescript {
+  bottom: 20%;
+  right: 5%;
+  animation-delay: 0.5s;
+}
+
+.ts-icon-text {
+  color: #3178c6;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.icon-nodejs {
+  top: 50%;
+  left: -10%;
+  animation-delay: 1s;
+}
+
+.node-icon-text {
+  color: #339933;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.icon-hexagon {
+  bottom: 10%;
+  left: 10%;
+  animation-delay: 1.5s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-header {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .portfolio-header-name {
+    font-size: 36px;
+  }
+  
+  .portfolio-header-stats {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+  
+  .avatar-container {
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+  }
+}
+
+/* Tablet breakpoint: tighten paddings and scale avatar */
+@media (max-width: 1024px) {
+  .portfolio-header {
+    padding: 60px 40px;
+    min-height: 65vh;
+  }
+
+  .portfolio-header-left { padding: 30px 10px; }
+
+  .portfolio-header-name { font-size: 44px; }
+
+  .avatar-container { width: 260px; height: 260px; }
+}
+
+@media (max-width: 480px) {
+  .portfolio-header-name { font-size: 28px; }
+  .portfolio-header-role { font-size: 18px; }
+  .portfolio-header-greeting { padding-left: 0; }
+}
