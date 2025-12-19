@@ -8,6 +8,9 @@
   padding: 40px 60px;
   background-color: #0a0a0a;
   color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .footer-copyright {
@@ -21,6 +24,14 @@
   }
   
   .footer-copyright {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-footer {
+    flex-direction: column;
+    gap: 12px;
     text-align: center;
   }
 }

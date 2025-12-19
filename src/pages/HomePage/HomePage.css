@@ -515,6 +515,30 @@
   }
 }
 
+/* Tablet breakpoint adjustments */
+@media (max-width: 1024px) {
+  .portfolio-skills { padding: 80px 32px; }
+  .portfolio-skills-grid { gap: 24px; }
+
+  .portfolio-projects { padding: 80px 32px; }
+  .project-thumbnail { min-width: 260px; }
+  .projects-container { gap: 24px; }
+}
+
+@media (max-width: 480px) {
+  .portfolio-skills { padding: 40px 16px; }
+  .portfolio-skills-grid { grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 12px; }
+
+  .portfolio-projects { padding: 40px 16px; }
+  .projects-container { gap: 16px; padding-bottom: 10px; }
+  .project-thumbnail { min-width: 200px; padding: 12px; }
+
+  .portfolio-journey { padding: 40px 16px; }
+  .portfolio-testimonials { padding: 40px 16px; }
+  .contact-container { grid-template-columns: 1fr; gap: 20px; }
+  .map-placeholder { height: 300px; }
+}
+
 /* Education Section Styles */
 .portfolio-education {
   padding: 100px 60px;

@@ -2,3 +2,11 @@
   padding: 60px 40px;
   background-color: #f7f7f7;
 }
+
+@media (max-width: 768px) {
+  .backend_portfolio-about { padding: 40px 20px; }
+}
+
+@media (max-width: 480px) {
+  .backend_portfolio-about { padding: 24px 12px; }
+}

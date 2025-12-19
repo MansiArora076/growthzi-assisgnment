@@ -100,3 +100,30 @@
     gap: 40px;
   }
 }
+
+/* Tablet adjustments */
+@media (max-width: 1024px) {
+  .portfolio-about {
+    padding: 80px 40px;
+  }
+
+  .portfolio-about-content {
+    gap: 32px;
+  }
+
+  .about-card { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .portfolio-about { padding: 40px 16px; }
+
+  .about-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+    width: 100%;
+  }
+
+  .about-card .about-card-title { font-size: 16px; }
+}
